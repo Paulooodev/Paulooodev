@@ -25,9 +25,9 @@ I'm a very big fan of **football** and **American football**. I keep up with bot
 
 ### 📫 Connect
 
-- **GitHub**: [@your-username](https://github.com/Paulooodev)
+- **GitHub**: [@Paulooodev](https://github.com/Paulooodev)
 - **Email**: oloyedepaul300@gmail.com
-- **X / Twitter**: [@your-handle](https://x.com/Pauloo_0x95)
+- **X / Twitter**: [@Paul](https://x.com/Pauloo_0x95)
 
 ---
 
