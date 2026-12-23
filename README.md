@@ -2,7 +2,7 @@
 
 I'm a junior frontend developer & blockchain builder. Graduated from McPherson University with a degree in Physical and Computer Science. I build products that sit at the intersection of Web2 and Web3, and I care deeply about execution.
 
-I recently shipped **FundChain**, a decentralized crowdfunding platform with milestone-based fund release, built with Next.js, Supabase, and Solidity. I enjoy turning ideas into working systems, from smart contracts to clean frontends.
+I recently shipped **FundChain**, a decentralized crowdfunding platform with milestone-based fund release, built with Next.js, and Solidity. I enjoy turning ideas into working systems, from smart contracts to clean frontends.
 
 ---
 
